@@ -1,0 +1,22 @@
+{
+  "contacts": [
+    {
+      "name": "Edison Tech",
+      "phone": "7510483455",
+      "email": "edison@example.com",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Jane Doe",
+      "phone": "987-654-3210",
+      "email": "jane.doe@example.com"
+    },
+    {
+      "id": "3",
+      "name": "John Smith",
+      "phone": "555-0199",
+      "email": "john.smith@test.com"
+    }
+  ]
+}
